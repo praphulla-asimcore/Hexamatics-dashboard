@@ -47,24 +47,34 @@ const pick = (o: any, keys: string[]): unknown => {
   return undefined
 }
 
-/** Walks any Zoho report tree and returns account-level rows. */
+/**
+ * Walks Zoho's trial balance and returns account-level rows.
+ *
+ * Layout seen from Zoho Books (Dec 2026):
+ *   trialbalance[]                 sections (Assets, Liabilities, …)
+ *     .account_transactions[]      account-type groups, carry `account_type`
+ *       .account_transactions[]    accounts: account_id, name, account_code,
+ *                                  net_debit_total, net_credit_total (own balance),
+ *                                  *_sub_account (incl. sub-accounts), depth
+ * Each account's own balance is used, so parent and sub-accounts are not
+ * counted twice. Older field names are still accepted as a fallback.
+ */
 export function parseTrialBalance(raw: any): ParsedTbRow[] {
   const out: ParsedTbRow[] = []
   const seen = new Set<string>()
-  const visit = (node: any, depth: number) => {
-    if (!node || typeof node !== 'object' || depth > 12) return
-    if (Array.isArray(node)) { node.forEach((x) => visit(x, depth + 1)); return }
+  const DEBIT = ['net_debit_total', 'net_debit', 'debit', 'debit_total', 'total_debit']
+  const CREDIT = ['net_credit_total', 'net_credit', 'credit', 'credit_total', 'total_credit']
+  const visit = (node: any, depth: number, inheritedType: string | null) => {
+    if (!node || typeof node !== 'object' || depth > 14) return
+    if (Array.isArray(node)) { node.forEach((x) => visit(x, depth + 1, inheritedType)); return }
+    const type = (pick(node, ['account_type']) as string | undefined)?.toString() || inheritedType
     const id = pick(node, ['account_id', 'accountId'])
     const name = pick(node, ['account_name', 'name', 'accountName'])
-    const hasAmounts = ['debit', 'credit', 'net_debit', 'net_credit', 'debit_total', 'credit_total', 'closing_balance', 'balance']
-      .some((k) => node[k] !== undefined)
-    const children = Object.values(node).filter((v) => Array.isArray(v)) as any[][]
-    if (id && name && hasAmounts) {
-      let debit = num(pick(node, ['debit', 'debit_total', 'total_debit', 'net_debit']))
-      let credit = num(pick(node, ['credit', 'credit_total', 'total_credit', 'net_credit']))
-      if (node.net_debit !== undefined || node.net_credit !== undefined) {
-        debit = num(node.net_debit); credit = num(node.net_credit)
-      }
+    const dKey = DEBIT.find((k) => node[k] !== undefined)
+    const cKey = CREDIT.find((k) => node[k] !== undefined)
+    if (id && name && (dKey || cKey)) {
+      const debit = dKey ? num(node[dKey]) : 0
+      const credit = cKey ? num(node[cKey]) : 0
       const key = String(id)
       if (!seen.has(key)) {
         seen.add(key)
@@ -72,15 +82,17 @@ export function parseTrialBalance(raw: any): ParsedTbRow[] {
           zohoAccountId: key,
           accountName: String(name).trim(),
           accountCode: (pick(node, ['account_code', 'code']) as string | undefined)?.toString().trim() || null,
-          accountType: (pick(node, ['account_type', 'type']) as string | undefined)?.toString() || null,
+          accountType: type,
           debit, credit, net: debit - credit,
         })
       }
     }
     // Sub-accounts carry their own balances, so keep walking below accounts too.
-    for (const arr of children) visit(arr, depth + 1)
+    for (const [k, v] of Object.entries(node)) {
+      if (Array.isArray(v) && k !== 'values' && k !== 'previous_values' && k !== 'account_type_col_span_list') visit(v, depth + 1, type)
+    }
   }
-  visit(raw, 0)
+  visit(raw, 0, null)
   return out
 }
 
