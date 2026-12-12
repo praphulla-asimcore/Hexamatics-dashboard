@@ -1,0 +1,170 @@
+[
+ {
+  "entity": "HCSSB",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 961898.4
+ },
+ {
+  "entity": "HexaHR",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 3292.8
+ },
+ {
+  "entity": "HSPL",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 442420.73
+ },
+ {
+  "entity": "HCI",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 707760.84
+ },
+ {
+  "entity": "HCI",
+  "counterparty": "HSPL",
+  "side": "receivable",
+  "amountLocal": 3356563.06
+ },
+ {
+  "entity": "HCI",
+  "counterparty": "PTHIT",
+  "side": "receivable",
+  "amountLocal": 4172237.11
+ },
+ {
+  "entity": "HMCL",
+  "counterparty": "HSPL",
+  "side": "receivable",
+  "amountLocal": 36322405.68
+ },
+ {
+  "entity": "PTHIT",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 1200000080.0
+ },
+ {
+  "entity": "PTHIT",
+  "counterparty": "HSPL",
+  "side": "receivable",
+  "amountLocal": 3882157285.07
+ },
+ {
+  "entity": "HNPL",
+  "counterparty": "HSSB",
+  "side": "receivable",
+  "amountLocal": 5094670.92
+ },
+ {
+  "entity": "HNPL",
+  "counterparty": "HSPL",
+  "side": "receivable",
+  "amountLocal": 4057741.65
+ },
+ {
+  "entity": "HNPL",
+  "counterparty": "HCI",
+  "side": "receivable",
+  "amountLocal": 137762.4
+ },
+ {
+  "entity": "HNPL",
+  "counterparty": "HMCL",
+  "side": "receivable",
+  "amountLocal": 16865.49
+ },
+ {
+  "entity": "HNPL",
+  "counterparty": "PTHIT",
+  "side": "receivable",
+  "amountLocal": 3764688.22
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "HCSSB",
+  "side": "payable",
+  "amountLocal": 962106.4
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "HexaHR",
+  "side": "payable",
+  "amountLocal": 3292.8
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "HSPL",
+  "side": "payable",
+  "amountLocal": 1444566.21
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "HCI",
+  "side": "payable",
+  "amountLocal": 48578.52
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "PTHIT",
+  "side": "payable",
+  "amountLocal": 329790.4
+ },
+ {
+  "entity": "HSSB",
+  "counterparty": "HNPL",
+  "side": "payable",
+  "amountLocal": 150339.99
+ },
+ {
+  "entity": "HSPL",
+  "counterparty": "HCI",
+  "side": "payable",
+  "amountLocal": 73528.59
+ },
+ {
+  "entity": "HSPL",
+  "counterparty": "HMCL",
+  "side": "payable",
+  "amountLocal": 23151.72
+ },
+ {
+  "entity": "HSPL",
+  "counterparty": "PTHIT",
+  "side": "payable",
+  "amountLocal": 332923.86
+ },
+ {
+  "entity": "HSPL",
+  "counterparty": "HNPL",
+  "side": "payable",
+  "amountLocal": 34141.6
+ },
+ {
+  "entity": "HCI",
+  "counterparty": "HNPL",
+  "side": "payable",
+  "amountLocal": 56792.93
+ },
+ {
+  "entity": "HMCL",
+  "counterparty": "HNPL",
+  "side": "payable",
+  "amountLocal": 253436.53
+ },
+ {
+  "entity": "PTHIT",
+  "counterparty": "HCI",
+  "side": "payable",
+  "amountLocal": 1189617522.49
+ },
+ {
+  "entity": "PTHIT",
+  "counterparty": "HNPL",
+  "side": "payable",
+  "amountLocal": 449207666.66
+ }
+]

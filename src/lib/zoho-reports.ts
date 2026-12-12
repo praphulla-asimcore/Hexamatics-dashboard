@@ -79,7 +79,7 @@ function buildItems(items: any[]): FSLineItem[] {
 //     ]},
 //   ]
 
-async function fetchRawPL(orgId: string, from: string, to: string): Promise<any> {
+export async function fetchRawPL(orgId: string, from: string, to: string): Promise<any> {
   return zohoFetch('/reports/profitandloss', {
     organization_id: orgId,
     from_date: from,
@@ -88,7 +88,7 @@ async function fetchRawPL(orgId: string, from: string, to: string): Promise<any>
   })
 }
 
-function parsePLData(raw: any): PLData {
+export function parsePLData(raw: any): PLData {
   const sections: any[] = raw?.profit_and_loss ?? []
 
   // Find a top-level section by keyword

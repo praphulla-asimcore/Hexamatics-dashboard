@@ -1,0 +1,149 @@
+/**
+ * Zoho Books trial balance pull.
+ *
+ * Endpoint: GET /books/v3/reports/trialbalance (the report behind Reports →
+ * Trial Balance in Zoho Books). The response is a tree of account groups; the
+ * parser walks it and keeps every node that carries an account id / name and
+ * debit / credit amounts, so it does not depend on the exact nesting.
+ *
+ * To avoid relying on how Zoho presents opening balances, each month is read
+ * as two inception-to-date trial balances:
+ *     closing(m)  = debit − credit from 2000-01-01 to the end of month m
+ *     net(m)      = closing(m) − closing(m − 1)
+ * Balance-sheet lines use closing(m); profit-or-loss lines use net(m).
+ *
+ * Use /api/consol/probe?entity=HSSB&period=2026-10 to see the raw response
+ * and parsed rows for one entity before relying on a pull.
+ */
+import { zohoFetch } from '../zoho-auth'
+import { fetchRawPL, parsePLData } from '../zoho-reports'
+import type { TbLine, Period } from './types'
+import { accountKey } from './lines'
+import { periodEnd, previousPeriod, parsePeriod } from './period'
+
+export interface ParsedTbRow {
+  zohoAccountId: string | null
+  accountName: string
+  accountCode: string | null
+  accountType: string | null
+  debit: number
+  credit: number
+  net: number   // debit − credit
+}
+
+const num = (v: unknown): number => {
+  if (v == null || v === '') return 0
+  if (typeof v === 'number') return v
+  const s = String(v).replace(/,/g, '').trim()
+  const neg = /^\(.*\)$/.test(s)
+  const x = parseFloat(s.replace(/[()]/g, ''))
+  return isNaN(x) ? 0 : neg ? -x : x
+}
+
+const pick = (o: any, keys: string[]): unknown => {
+  for (const k of keys) if (o && o[k] !== undefined && o[k] !== null && o[k] !== '') return o[k]
+  return undefined
+}
+
+/** Walks any Zoho report tree and returns account-level rows. */
+export function parseTrialBalance(raw: any): ParsedTbRow[] {
+  const out: ParsedTbRow[] = []
+  const seen = new Set<string>()
+  const visit = (node: any, depth: number) => {
+    if (!node || typeof node !== 'object' || depth > 12) return
+    if (Array.isArray(node)) { node.forEach((x) => visit(x, depth + 1)); return }
+    const id = pick(node, ['account_id', 'accountId'])
+    const name = pick(node, ['account_name', 'name', 'accountName'])
+    const hasAmounts = ['debit', 'credit', 'net_debit', 'net_credit', 'debit_total', 'credit_total', 'closing_balance', 'balance']
+      .some((k) => node[k] !== undefined)
+    const children = Object.values(node).filter((v) => Array.isArray(v)) as any[][]
+    if (id && name && hasAmounts) {
+      let debit = num(pick(node, ['debit', 'debit_total', 'total_debit', 'net_debit']))
+      let credit = num(pick(node, ['credit', 'credit_total', 'total_credit', 'net_credit']))
+      if (node.net_debit !== undefined || node.net_credit !== undefined) {
+        debit = num(node.net_debit); credit = num(node.net_credit)
+      }
+      const key = String(id)
+      if (!seen.has(key)) {
+        seen.add(key)
+        out.push({
+          zohoAccountId: key,
+          accountName: String(name).trim(),
+          accountCode: (pick(node, ['account_code', 'code']) as string | undefined)?.toString().trim() || null,
+          accountType: (pick(node, ['account_type', 'type']) as string | undefined)?.toString() || null,
+          debit, credit, net: debit - credit,
+        })
+      }
+    }
+    // Sub-accounts carry their own balances, so keep walking below accounts too.
+    for (const arr of children) visit(arr, depth + 1)
+  }
+  visit(raw, 0)
+  return out
+}
+
+export async function fetchRawTrialBalance(orgId: string, from: string, to: string): Promise<any> {
+  return zohoFetch('/reports/trialbalance', {
+    organization_id: orgId,
+    from_date: from,
+    to_date: to,
+    cash_based: 'false',
+    show_rows: 'non_zero',
+  })
+}
+
+const INCEPTION = '2000-01-01'
+
+export async function fetchInceptionBalances(orgId: string, period: Period): Promise<{ rows: ParsedTbRow[]; raw: any }> {
+  const raw = await fetchRawTrialBalance(orgId, INCEPTION, periodEnd(period))
+  return { rows: parseTrialBalance(raw), raw }
+}
+
+/**
+ * Builds the TB lines for an entity and month. `prevClosing` (account key →
+ * closing) is taken from the database when the previous month is loaded;
+ * otherwise it is fetched from Zoho as well.
+ */
+export async function pullEntityMonth(
+  entity: string, orgId: string, period: Period, prevClosing: Map<string, number> | null,
+): Promise<{ lines: (TbLine & { zohoAccountId?: string | null; zohoAccountType?: string | null })[]; zohoProfitYtd: number | null; warnings: string[] }> {
+  const warnings: string[] = []
+  const cur = await fetchInceptionBalances(orgId, period)
+  if (!cur.rows.length) throw new Error(`Zoho returned no trial-balance rows for ${entity} ${period} — open the probe to inspect the response`)
+
+  let prev = prevClosing
+  const { month } = parsePeriod(period)!
+  if (!prev) {
+    const p = await fetchInceptionBalances(orgId, previousPeriod(period))
+    prev = new Map(p.rows.map((r) => [accountKey(r.accountCode, r.accountName), r.net]))
+    if (month !== 1) warnings.push(`${previousPeriod(period)} was not loaded; its closing balances were read from Zoho for the month's movement`)
+  }
+
+  const lines = cur.rows.map((r) => {
+    const key = accountKey(r.accountCode, r.accountName)
+    const closing = r.net
+    return {
+      entity, period, accountKey: key, accountName: r.accountName, accountCode: r.accountCode,
+      net: Math.round((closing - (prev!.get(key) ?? 0)) * 100) / 100,
+      closing: Math.round(closing * 100) / 100,
+      zohoAccountId: r.zohoAccountId, zohoAccountType: r.accountType,
+    }
+  })
+  // Accounts that existed last month but are now nil still moved this month.
+  const present = new Set(lines.map((l) => l.accountKey))
+  for (const [key, closing] of prev) {
+    if (!present.has(key) && Math.abs(closing) > 0.004) {
+      lines.push({ entity, period, accountKey: key, accountName: key.split('|')[1] ?? key, accountCode: key.split('|')[0] || null,
+        net: Math.round(-closing * 100) / 100, closing: 0, zohoAccountId: null, zohoAccountType: null })
+    }
+  }
+
+  let zohoProfitYtd: number | null = null
+  try {
+    const plRaw = await fetchRawPL(orgId, `${period.slice(0, 4)}-01-01`, periodEnd(period))
+    zohoProfitYtd = parsePLData(plRaw).netProfit
+  } catch (e: any) {
+    warnings.push(`Zoho P&L cross-check failed: ${e.message}`)
+  }
+  return { lines, zohoProfitYtd, warnings }
+}

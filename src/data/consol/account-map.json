@@ -1,0 +1,6356 @@
+[
+ {
+  "entity": "HCI",
+  "accountName": "13th Month Salary",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Accounts Payable",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Accounts Receivable",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Accrued Consultant Salary",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Accrued Sales",
+  "accountCode": null,
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Accumulated Depreciation",
+  "accountCode": null,
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount Due from Related Party-HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount Due to  Related Company - PTHIT",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount Due to Related Company - PTHIT - IDR",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount Due to Related Company HBL",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount Due to related company - HBL - BDT",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due from Director",
+  "accountCode": null,
+  "schedule": "Due from Director",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due to related company_HSPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due to related company_HSPL_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due to related company_HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due to related company_HSSB_MYR",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Amount due to related party - HSPL - SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Audit Fees",
+  "accountCode": "3.3.1",
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Bank Charges & Transaction Fees",
+  "accountCode": "3.9.3",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Bank Fees and Charges",
+  "accountCode": null,
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Business Expenses",
+  "accountCode": "3.4.12",
+  "schedule": "Business Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Business Permit and License",
+  "accountCode": null,
+  "schedule": "Office expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Business Support Services (BSS) - Expense",
+  "accountCode": "2.2",
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Business Support Services (BSS) - Revenue",
+  "accountCode": "1.2",
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "CL:Accruals",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Cash at Bank  MayBank - Forex",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Cash at Bank - Landbank PHP",
+  "accountCode": "HCI-1001",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Cash at Bank - MayBank",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Cash at Bank - MayBank USD",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Centralised Finance Cost",
+  "accountCode": null,
+  "schedule": "Centralised Finance Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Computer Equipments",
+  "accountCode": null,
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Consultancy Fee",
+  "accountCode": null,
+  "schedule": "Consulting Fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Consultant Claims and Reimbursements",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Consultant Insurance",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "DOLE 174",
+  "accountCode": null,
+  "schedule": "Office expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Deferred Tax Assets",
+  "accountCode": null,
+  "schedule": "Deferred Tax Assets",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Other Receivables- Non-Current",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Depreciation Expense",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Employee Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Employee Reimbursements",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Furniture and Equipment",
+  "accountCode": null,
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "HDMF Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Insurance expense",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Internal Staff Salaries",
+  "accountCode": null,
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Legal and Professional Fees",
+  "accountCode": "3.3.3",
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Office Expenses",
+  "accountCode": null,
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Other Income PL",
+  "accountCode": null,
+  "schedule": "Other income",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Other Receivables",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Other payables",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "PHIC Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "PIT Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Payables Written Back",
+  "accountCode": null,
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Petty Cash",
+  "accountCode": null,
+  "schedule": "Petty Cash",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Prepaid Expenses",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Prepaid Insurance",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Project Expenses",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Provision of Income Tax",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Provision of Income Tax (P/L)",
+  "accountCode": null,
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Receivables Written Off",
+  "accountCode": null,
+  "schedule": "AR Written off",
+  "groupingHead": "Accounts Receivable Written Off",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Rent Expense",
+  "accountCode": null,
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Retained Earnings",
+  "accountCode": null,
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "SSS Loan Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "SSS Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Salary Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Service Income",
+  "accountCode": "HCI-4001",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Share Capital",
+  "accountCode": null,
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Shared Services - Expense",
+  "accountCode": null,
+  "schedule": "Shared Services",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Shared Services - Income",
+  "accountCode": null,
+  "schedule": "Shared Services",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Sick Leave and Vacation Leave",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Tax Payable",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Tax Payable (CA)",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Travel and Accommodation COGS",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Travel and Accommodation Expenses",
+  "accountCode": null,
+  "schedule": "Travelling Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Unearned Revenue",
+  "accountCode": null,
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Withholding Tax Payable",
+  "accountCode": null,
+  "schedule": "Withholding Tax Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "Withholding tax receivables",
+  "accountCode": "HCI-1101",
+  "schedule": "Advance Tax",
+  "groupingHead": "Advance Tax",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCI",
+  "accountName": "salaries and wages",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Accounts Payable",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Accounts Receivable",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Asset",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Accrued Consultant Salary",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Advance Tax",
+  "accountCode": null,
+  "schedule": "Advance Tax",
+  "groupingHead": "Advance Tax",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Allowance for impairment - Karya Indah (V182 manual adj.)",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Asset",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Amount due to related companies:Amount due to related companies_HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Bank Charges & Transaction Fees",
+  "accountCode": "3.9.3",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Cash at Bank - MBB_MYR (564128827049)",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Cash in hand",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Consultant Salaries and Benefits",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Consulting Fees",
+  "accountCode": null,
+  "schedule": "Consulting Fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Consulting Services",
+  "accountCode": null,
+  "schedule": "Consulting",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Current Tax Liabilities",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Deferred Tax Assets",
+  "accountCode": null,
+  "schedule": "Deferred Tax Assets",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Other Receivables- Non-Current",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "EOR Sales",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Employee Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Income Tax Expense",
+  "accountCode": null,
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Legal, Audit, and Professional Fees",
+  "accountCode": null,
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Loss of impairment of financial assets",
+  "accountCode": null,
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Other payables and accruals",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Retained Earnings",
+  "accountCode": null,
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Share Capital",
+  "accountCode": null,
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "HCSSB",
+  "accountName": "Statutory Liabilities",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Accounts Payable",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Accounts Receivable",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Accrued Consultant Salary",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Accrued Liability",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Accrued Sales",
+  "accountCode": null,
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Amount Due from Related Company_HSSB_MMK",
+  "accountCode": "HMCL-005",
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Audit Fees",
+  "accountCode": "3.3.1",
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Bank Fees and Charges",
+  "accountCode": null,
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "CL: Amount Due To Related Company_PTHIT_IDR",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "CL: Amount Due To Related Company_PTHIT_MMK",
+  "accountCode": "HMCL-017",
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "CL: Withholding Tax Payable_MMK",
+  "accountCode": "HMCL-022",
+  "schedule": "Withholding tax Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "CT @ 5% Payable",
+  "accountCode": "HMCL-025",
+  "schedule": "SST/VAT Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "CT @ 5% Receivable",
+  "accountCode": "HMCL-003",
+  "schedule": "VAT Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Cash at Bank _CB Bank _USD",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Cash at Bank_CB Bank_MMK",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Central Finance Services",
+  "accountCode": null,
+  "schedule": "Centralised Finance Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Consultancy Fees",
+  "accountCode": "2.1.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Deferred Expenses",
+  "accountCode": null,
+  "schedule": "Other receivables and deposits",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Due From Director",
+  "accountCode": "HMCL-010",
+  "schedule": "Due from Director",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Legal and Professional Fees",
+  "accountCode": "3.3.3",
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Other Expense",
+  "accountCode": "3.9",
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Other Payables",
+  "accountCode": "HMCL-015",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Output Tax",
+  "accountCode": null,
+  "schedule": "SST/VAT Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Penalties",
+  "accountCode": null,
+  "schedule": "Fines and Penalties",
+  "groupingHead": "Other Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Postage & Courier",
+  "accountCode": null,
+  "schedule": "Postage & Courier",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Prepaid Expenses",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Printing and Stationery",
+  "accountCode": null,
+  "schedule": "Printing and stationery",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Rent Expense",
+  "accountCode": null,
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Retained Earnings",
+  "accountCode": "HMCL-004",
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "SSC Payable",
+  "accountCode": "HMCL-021",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Salary Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Sales",
+  "accountCode": "HMCL-026",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Share Capital",
+  "accountCode": "HMCL-024",
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Unbilled Revenue",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HMCL",
+  "accountName": "Withholding Tax Receivable _USD",
+  "accountCode": "HMCL-013",
+  "schedule": "Withholding Tax Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accounts Payable",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Accounts Payable",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accounts Receivable",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accrued Revenue",
+  "accountCode": null,
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accumulated Depreciation PPE",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accumulated Depreciation ROU",
+  "accountCode": null,
+  "schedule": "Right Of Use Asset",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accumulated Depreciation | Furniture and Fixtures",
+  "accountCode": null,
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accumulated Depreciation | Leasehold Improvements",
+  "accountCode": null,
+  "schedule": "Leasehold buildings",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Accumulated Depreciation | Office Equipment",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Advance to Director",
+  "accountCode": null,
+  "schedule": "Other receivables and deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due From Related Company - HSPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due From Related Company - HSPL - USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due From Related Party - HSPL - USD Ex. Gain/Loss",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due to Related Company- HSSB - MYR",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due to Related Company- PTHIT",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due to Related Company- PTHIT - IDR",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount Due to Related Party - PTHIT - IDR Ex. Gain/Loss",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Amount due to Related company - HSPL - USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Audit Expenses",
+  "accountCode": null,
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Bank Charges & Transaction Fee",
+  "accountCode": "Hx-6050",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Business Permits & Licenses",
+  "accountCode": "3.4.7",
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Business Travel Expenses",
+  "accountCode": "3.4.4",
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "CIT Payable",
+  "accountCode": null,
+  "schedule": "Current tax Liabilities",
+  "groupingHead": "Current tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Cash at Bank - SCB",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Client Meals \u2013 Reimbursable",
+  "accountCode": null,
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Consultant Expense",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Consultant Salaries and Benefits",
+  "accountCode": "Hx-5001",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Cost from Business Support Services (BSS)",
+  "accountCode": "Hx-5010",
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Cost of Consulting Services",
+  "accountCode": "Hx-5020",
+  "schedule": "Consulting",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Deferred Tax Assets",
+  "accountCode": null,
+  "schedule": "Deferred Tax Assets",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Other Receivables- Non-Current",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Deferred Tax Income/(Expenses)",
+  "accountCode": null,
+  "schedule": "Deferred Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Deposits and Advances",
+  "accountCode": null,
+  "schedule": "Deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Depreciation & Amortization",
+  "accountCode": "3.7",
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Electricity and Water",
+  "accountCode": "Hx-6021",
+  "schedule": "Electricity and water",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Employee Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Advance and Deposits",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating Income",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Furniture and Fixtures",
+  "accountCode": null,
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "IT and Software Expenses",
+  "accountCode": "Hx-6030",
+  "schedule": "IT and Software Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Imp. Loss Allowance",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Insurance",
+  "accountCode": "Hx-6070",
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Interest Expense",
+  "accountCode": null,
+  "schedule": "Interest on Lease Liability",
+  "groupingHead": "Finance Costs",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Internet and Communication",
+  "accountCode": "Hx-6022",
+  "schedule": "Internet Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Janitorial Expense",
+  "accountCode": null,
+  "schedule": "Office expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Lease Liability",
+  "accountCode": null,
+  "schedule": "Lease Liability",
+  "groupingHead": "Lease Liability",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Leasehold Improvements",
+  "accountCode": null,
+  "schedule": "Leasehold buildings",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Legal, Audit, and  Professional Fees",
+  "accountCode": "Hx-6040",
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Miscellaneous / Other Admin Expenses",
+  "accountCode": "Hx-6120",
+  "schedule": "Office expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Office Equipment",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Office Supplies & Stationery",
+  "accountCode": "Hx-6110",
+  "schedule": "Printing and stationery",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Operating Lease Payable",
+  "accountCode": null,
+  "schedule": "Lease Liability",
+  "groupingHead": "Lease Liability",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Other Expense",
+  "accountCode": "3.9",
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Other Expenses",
+  "accountCode": null,
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Other Financial Liability",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Other Income",
+  "accountCode": "4.3",
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Other Payables",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Owner's Equity",
+  "accountCode": null,
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Prepaid Expense",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Prepaid Expenses",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Prepaid Expenses",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Prepaid Expenses",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Prepaid Insurance",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Prepaid Expenses",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Printing and Stationery",
+  "accountCode": null,
+  "schedule": "Printing and stationery",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Property and Equipments",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Provision for Staff Bonus",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Provision of Tax",
+  "accountCode": null,
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Provison for TDS fine",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Recruitment & HR Services",
+  "accountCode": null,
+  "schedule": "Recruitment Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Refundable Deposits",
+  "accountCode": null,
+  "schedule": "Deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Rent Expense",
+  "accountCode": null,
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Rental Expense",
+  "accountCode": "Hx-6011",
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Rental Tax",
+  "accountCode": "3.4.8",
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Repairs and Maintenance",
+  "accountCode": null,
+  "schedule": "Repairs and Maintenance",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Administrative Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Retained Earnings",
+  "accountCode": null,
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital and Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Revenue from Business Support Services (BSS)",
+  "accountCode": "Hx-4020",
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Revenue from Consulting Services",
+  "accountCode": "Hx-4040",
+  "schedule": "Consulting",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Revenue from Employer of Record (EOR)",
+  "accountCode": "Hx-4000",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Reverse VAT Input Receivable",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Reverse VAT Output Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Right Of Use Asset",
+  "accountCode": null,
+  "schedule": "Right Of Use Asset",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "SSF Contribution Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "SST Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Salary Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Salary and Wages Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Security Deposit",
+  "accountCode": null,
+  "schedule": "Deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Security Expense",
+  "accountCode": null,
+  "schedule": "Security expense",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Shared Services - Expense",
+  "accountCode": null,
+  "schedule": "FInancial Shared Service",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Shared Services - Income",
+  "accountCode": null,
+  "schedule": "FInancial Shared Service",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Bonuses & Incentives",
+  "accountCode": "Hx-6002",
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Engagement & Recreation",
+  "accountCode": null,
+  "schedule": "Office expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Receivable",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Reimbursement Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Salaries & Wages",
+  "accountCode": "Hx-6000",
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Staff Welfare & Claims",
+  "accountCode": "Hx-6001",
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "TDS Payable",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "TDS Payable- Other Expenses",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "TDS Payable- Staff",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "TDS on House Rent",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Tax - Corporate Income Tax Payable",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Tax Payable",
+  "accountCode": null,
+  "schedule": "Current tax Liabilities",
+  "groupingHead": "Current tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Tax Penalty",
+  "accountCode": null,
+  "schedule": "Fines and Penalties",
+  "groupingHead": "Other Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Travel & Entertainment",
+  "accountCode": "Hx-6100",
+  "schedule": "Travelling Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Unearned Revenue",
+  "accountCode": null,
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Contract Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Unrealized Exchange Gain/Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating Income",
+  "isPL": true
+ },
+ {
+  "entity": "HNPL",
+  "accountName": "Vat Receivables",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Accounts Payable",
+  "accountCode": "HSPL-AC063",
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Accruals",
+  "accountCode": "HSPL-AC004",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Accrued Consultant Salary",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Accrued Sales",
+  "accountCode": "HSPL-AC005",
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Accumulated Amortization",
+  "accountCode": null,
+  "schedule": "Software and Technology",
+  "groupingHead": "Intangible Assets",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amortization.",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HACL",
+  "accountCode": null,
+  "schedule": "Hexamatics Asia Co. Ltd",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HCI",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HCI_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HCI_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HNPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HSSB_LKR",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HSSB_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_HSSB_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_Hexa Sri Lanka (HLL)",
+  "accountCode": null,
+  "schedule": "Hexamatics Lanka Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_Hexa Taiwan (HTPL)",
+  "accountCode": null,
+  "schedule": "Hexamatics Taiwan Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_PTHIT",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_PTHIT (SGD)",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party:Amount due from related party_PTHIT (USD)",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party_HBL",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party_HBL_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due from related party_HBL_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to HCI",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to director",
+  "accountCode": "HSPL-AC008",
+  "schedule": "Amount Due to Director",
+  "groupingHead": "Amount Due to Director",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to related party:Amount due to related party_HSSB_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to related party:Amount due to related party_HSSB_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to related party:Amount due to related party_PTHIT_USD",
+  "accountCode": null,
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to related party_HNPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Amount due to related party_HSSB_RM",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Annual disbursement",
+  "accountCode": "HSPL-AC010",
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Audit Fees",
+  "accountCode": "3.3.1",
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Bank charges",
+  "accountCode": "HSPL-AC013",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Cash at Bank - SC EUR",
+  "accountCode": "HSPL-AC016",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Cash at Bank - SC SGD",
+  "accountCode": "HSPL-AC015",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Cash at Bank - SC USD",
+  "accountCode": "HSPL-AC070",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Cash at bank - SC EUR - FOREX",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Cash at bank - SC USD - FOREX",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Centralised Finance Cost",
+  "accountCode": null,
+  "schedule": "Centralised Finance Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Consultancy Fees",
+  "accountCode": "2.1.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Consultancy and Advisory Fees",
+  "accountCode": null,
+  "schedule": "Consulting Fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Consultant Claims and Reimbursements",
+  "accountCode": "Hx-5002",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Consultant Salaries and Benefits",
+  "accountCode": "Hx-5001",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Consulting Services",
+  "accountCode": "Hx-4040",
+  "schedule": "Consulting",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Contra Account",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Director's fees",
+  "accountCode": "HSPL-AC023",
+  "schedule": "Director Fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Dues and Subscriptions",
+  "accountCode": null,
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Employee Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Employer of Record Services (EOR)",
+  "accountCode": "Hx-4000",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating Income",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "GST Tax Payable",
+  "accountCode": "HSPL-AC030",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Income tax payable",
+  "accountCode": "HSPL-AC036",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Input Tax",
+  "accountCode": null,
+  "schedule": "VAT Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Insurance",
+  "accountCode": "HSPL-AC037",
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Internal Salary",
+  "accountCode": null,
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Legal and Professional Fees",
+  "accountCode": "3.3.3",
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Management Services",
+  "accountCode": null,
+  "schedule": "Shared Services",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Management Services Cost",
+  "accountCode": null,
+  "schedule": "Shared Services",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Office rental",
+  "accountCode": "HSPL-AC066",
+  "schedule": "rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Other Expense",
+  "accountCode": "3.9",
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Other Income",
+  "accountCode": "4.3",
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Other payables",
+  "accountCode": "HSPL-AC045",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Output Tax",
+  "accountCode": null,
+  "schedule": "SST/VAT Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "PPE- Computer and Equipments",
+  "accountCode": null,
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Payables Written Back",
+  "accountCode": null,
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Prepaid expenses",
+  "accountCode": "HSPL-AC050",
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Prepaid expenses: CorpPass Retainer- prepaid expenses",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Prepaid expenses:Annual disbursement - prepaid expenses",
+  "accountCode": "HSPL-AC051",
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Prepaid expenses:Secretarial fees - prepaid expenses",
+  "accountCode": "HSPL-AC052",
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Provision for Audit Fees",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Provision for ECL on trade receivables",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Provision of Income Tax",
+  "accountCode": null,
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Provision of Income Tax (P/L)",
+  "accountCode": null,
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Receivables Written Off",
+  "accountCode": null,
+  "schedule": "AR Written off",
+  "groupingHead": "Accounts Receivable Written Off",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Recruitment Expenses",
+  "accountCode": null,
+  "schedule": "Recruitment Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Retained earnings",
+  "accountCode": "HSPL-AC055",
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Retainer Fees",
+  "accountCode": "3.3.4",
+  "schedule": "Other Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Salary Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Secretarial fee",
+  "accountCode": "HSPL-AC059",
+  "schedule": "Secretarial and filing fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Share capital",
+  "accountCode": "HSPL-AC060",
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Software and Technology",
+  "accountCode": null,
+  "schedule": "Software and Technology",
+  "groupingHead": "Intangible Assets",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Statutory contribution - CPF, SDL (COS)",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Trade Receivable",
+  "accountCode": "HSPL-AC064",
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Trade payables",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Trade receivables",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Travel Expense",
+  "accountCode": null,
+  "schedule": "Travelling expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Unbilled Revenue",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSPL",
+  "accountName": "Unearned Revenue",
+  "accountCode": null,
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "(Finance Cost) - Hire Purchase Interest",
+  "accountCode": "HSSB-086",
+  "schedule": "Finance Cost- HP Loan",
+  "groupingHead": "Finance Costs",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "(Finance Cost) - Hire Purchase Interest - 06983011567",
+  "accountCode": null,
+  "schedule": "Finance Cost- HP Loan",
+  "groupingHead": "Finance Costs",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "(Finance Cost) - Term Loan Interest",
+  "accountCode": "HSSB-114",
+  "schedule": "Finance Cost- Term Loan",
+  "groupingHead": "Finance Costs",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "(Finance Cost) - WCL Loan Interest",
+  "accountCode": null,
+  "schedule": "Finance Cost- WC Loan",
+  "groupingHead": "Finance Costs",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "APC - BPJS TK, SSC, SSS, SOCSO, EIS",
+  "accountCode": "2.6.1.10.3",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "APC - Consultant Salaries and Benefits",
+  "accountCode": "2.6.1.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "APC - EPF, SSF, CPF, Pag-IBIG/HDMF",
+  "accountCode": "2.6.1.10.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "APC - HRDF, SDL",
+  "accountCode": "2.6.1.10.4",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "APC - TDS, PCB/MTD, PIT",
+  "accountCode": "2.6.1.10.7",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Accounts Payable",
+  "accountCode": "HSSB-132",
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Accounts Receivable",
+  "accountCode": "HSSB-127",
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Accrued Consultant Salary",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Advance Loan",
+  "accountCode": null,
+  "schedule": "Advance Loan",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Advance Tax",
+  "accountCode": null,
+  "schedule": "Advance Tax",
+  "groupingHead": "Advance Tax",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Advance to Vendor",
+  "accountCode": "HSSB-161",
+  "schedule": "Advance to Vendor",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Allowance for Impairment on Investment in Subsidiary",
+  "accountCode": null,
+  "schedule": "Investment in Subsidiary",
+  "groupingHead": "Investment in Subsidiary",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Allowance of ECL-Due from Subsidiaries",
+  "accountCode": null,
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount Due from Subsidiary Hexa Hr Sdn Bhd",
+  "accountCode": null,
+  "schedule": "HexaHR Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount Due to Directors",
+  "accountCode": null,
+  "schedule": "Amount Due to Director",
+  "groupingHead": "Amount Due to Director",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount Due to Related Companies:Amount Due to Related Companies_Datacrats",
+  "accountCode": "HSSB-043",
+  "schedule": "Datacrats",
+  "groupingHead": "Amount Due to Related Companies",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from Hexamatics Sdn Bhd",
+  "accountCode": null,
+  "schedule": "Hexamatics Sdn. Bhd.",
+  "groupingHead": "Amount Due from Related Companies",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from Subsidiaries-ECL-HNPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from director",
+  "accountCode": "HSSB-010",
+  "schedule": "Due from Director",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from related companies:Amount due from related companies_CNG",
+  "accountCode": "HSSB-012",
+  "schedule": "CNG",
+  "groupingHead": "Amount Due from Related Companies",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from related companies:Amount due from related companies_HEDU",
+  "accountCode": "HSSB-016",
+  "schedule": "Hexa Consult (HEDU)",
+  "groupingHead": "Amount Due from Related Companies",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from related companies:Amount due from related companies_Hexarta",
+  "accountCode": "HSSB-018",
+  "schedule": "Others",
+  "groupingHead": "Amount Due from Related Companies",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries: Amount due from subsidiaries_HCSSB",
+  "accountCode": null,
+  "schedule": "Hexa Consulting Services Sdn. Bhd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HBL",
+  "accountCode": "HSSB-014",
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HCI",
+  "accountCode": "HSSB-015",
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HSPL",
+  "accountCode": "HSSB-020",
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HSPL_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HSPL_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_HexaNepal",
+  "accountCode": "HSSB-511",
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due from subsidiaries:Amount due from subsidiaries_PTHIT",
+  "accountCode": "HSSB-023",
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to Subsidiaries:Amount due to Subsidiaries_HBL_BDT",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to Subsidiaries:Amount due to Subsidiaries_HMCL_MMK",
+  "accountCode": null,
+  "schedule": "Hexamatics Myanmar Co. ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to Subsidiaries:Amount due to Subsidiaries_HSPL_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to Subsidiaries_HSPL_SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to subsidiaries:Amount due to subsidiaries_HBL",
+  "accountCode": "HSSB-168",
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to subsidiaries:Amount due to subsidiaries_HCI",
+  "accountCode": "HSSB-169",
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to subsidiaries:Amount due to subsidiaries_HCI_PHP",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to subsidiaries:Amount due to subsidiaries_HSPL",
+  "accountCode": "HSSB-133",
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Amount due to subsidiaries:Amount due to subsidiaries_PTHIT",
+  "accountCode": "HSSB-134",
+  "schedule": "PT. Hexamatics Info Tech",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Audit Fee",
+  "accountCode": "HSSB-071",
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Bank Charges & Transaction Fees",
+  "accountCode": "3.9.3",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Business Expenses",
+  "accountCode": "3.4.12",
+  "schedule": "Business Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CC - BPJS TK, SSC, SSS, SOCSO, EIS",
+  "accountCode": "2.6.2.10.3",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CC - Consultant Salaries and Benefits",
+  "accountCode": "2.6.2.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CC - EPF, SSF, CPF, Pag-IBIG/HDMF",
+  "accountCode": "2.6.2.10.1",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CC - HRDF, SDL",
+  "accountCode": "2.6.2.10.4",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CC - TDS, PCB/MTD, PIT",
+  "accountCode": "2.6.2.10.7",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CIMB Credit Card_CC-1",
+  "accountCode": "CIMB_CC-1",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CIMB Credit Card_CC-2",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CIMB Credit Card_CC-3",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CL- Hire Purchase Payables",
+  "accountCode": "HSSB-054",
+  "schedule": "Hire Purchase Payables",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CL- Term Loan - Alliance Bank (141670052021079)",
+  "accountCode": "HSSB-137",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CL- Term Loan - CIMB (1607890431)",
+  "accountCode": "HSSB-138",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "CL- Term Loan - Maybank (464128615674)",
+  "accountCode": "HSSB-139",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - CIMB (8002604295)",
+  "accountCode": "HSSB-006",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - CIMB (8603921662)",
+  "accountCode": "HSSB-002",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - MBB_MYR",
+  "accountCode": "HSSB-003",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - MBB_MYR_USD",
+  "accountCode": "HSSB-004",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - MBB_MYR_USD_FOREX",
+  "accountCode": "HSSB-004",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - SCB_MYR",
+  "accountCode": "HSSB-005",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank - SCB_USD",
+  "accountCode": "HSSB-128",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cash at Bank- CIMB (8011577179)",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Centralised Finance Cost",
+  "accountCode": "HSSB-171",
+  "schedule": "Centralised Finance Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Centralised HR Cost",
+  "accountCode": null,
+  "schedule": "Centralised HR Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Communication & Subscriptions",
+  "accountCode": "Hx-6090",
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consultant Insurance",
+  "accountCode": "Hx-5003",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consultant Salaries and Benefits",
+  "accountCode": "Hx-5001",
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consultant Salary Payable",
+  "accountCode": "HSSB-041",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consultant cash advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consultant recruitment & onboarding",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Consulting Services",
+  "accountCode": "Hx-4040",
+  "schedule": "Consulting",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cost of Consulting Services",
+  "accountCode": "Hx-5020",
+  "schedule": "Consulting",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cost of Delivery Centre",
+  "accountCode": "Hx-5012",
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cost of Immigration",
+  "accountCode": "Hx-5011",
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Cost of Sales - Permanent Placement",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Current Asset Held for Sale",
+  "accountCode": null,
+  "schedule": "Assets Held for Sale",
+  "groupingHead": "Assets Held for Sale",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Current Tax Liabilities",
+  "accountCode": "HSSB-046",
+  "schedule": "Current Tax Liabilities",
+  "groupingHead": "Current Tax Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Deferred Revenue",
+  "accountCode": null,
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Deferred Tax Liability",
+  "accountCode": null,
+  "schedule": "Deferred Tax Liabilities",
+  "groupingHead": "Deferred Tax Liabilities",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Deferred tax assets",
+  "accountCode": "HSSB-039",
+  "schedule": "Deferred Tax Assets",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Other Receivables- Non-Current",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Delivery Centre",
+  "accountCode": "Hx-4022",
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Deposits",
+  "accountCode": "HSSB-026",
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Depreciation & Amortization",
+  "accountCode": "3.7",
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Director Fees",
+  "accountCode": "HSSB-080",
+  "schedule": "Director Fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Discount",
+  "accountCode": null,
+  "schedule": "Others",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Dividends payable",
+  "accountCode": "HSSB-047",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Dues and subscriptions",
+  "accountCode": "HSSB-082",
+  "schedule": "Dues and subscriptions",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "EP Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Employee Advance",
+  "accountCode": null,
+  "schedule": "Employee Advance",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Employee Cash Advances",
+  "accountCode": "HSSB-027",
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Employer of Record Services (EOR)",
+  "accountCode": "Hx-4000",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": "HSSB-122",
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating Income",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Fixed Deposit (50114099870001)",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Fixed Deposit (50114099870002)",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "IT and Software Expenses",
+  "accountCode": "Hx-6030",
+  "schedule": "IT and Software Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Immigration Services",
+  "accountCode": "Hx-4021",
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Impairment loss of Investment in Subsidiary-HNPL",
+  "accountCode": null,
+  "schedule": "Other Expenses",
+  "groupingHead": "Other Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Income Tax expense",
+  "accountCode": "HSSB-149",
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Insurance and Road Tax",
+  "accountCode": "HSSB-088",
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Internal Salary Payable",
+  "accountCode": "HSSB-043",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Investment in Subsidiary",
+  "accountCode": null,
+  "schedule": "Investment in Subsidiary",
+  "groupingHead": "Investment in Subsidiary",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Legal, Audit, and Professional Fees",
+  "accountCode": "Hx-6040",
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Merchantrade Card (4912 5400 9061 5877)",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Merchantrade Corporate Account",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "NCL- Hire Purchase Payables",
+  "accountCode": "HSSB-054",
+  "schedule": "Hire Purchase Payables",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "NCL- Hire Purchase Payables - 06983011567",
+  "accountCode": null,
+  "schedule": "Hire Purchase Payables",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "NCL- Term Loan - Alliance Bank (141670052021079)",
+  "accountCode": "HSSB-137",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "NCL- Term Loan - CIMB (1607890431)",
+  "accountCode": "HSSB-138",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "NCL- Term Loan - Maybank (464128615674)",
+  "accountCode": "HSSB-139",
+  "schedule": "Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Office Rent",
+  "accountCode": "3.2.1",
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Other Expenses",
+  "accountCode": "HSSB-144",
+  "schedule": "Other Expenses",
+  "groupingHead": "Other Expenses",
+  "grouping": "Other Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Other Income",
+  "accountCode": "4.3",
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Other Income - Gain on disposal of Building",
+  "accountCode": null,
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Other Income",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Other payables and accruals",
+  "accountCode": "HSSB-052",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Other receivables and deposits",
+  "accountCode": "HSSB-029",
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Accumulated Depreciation_Computer",
+  "accountCode": "HSSB-032",
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Accumulated Depreciation_Furniture & Fittings/Tools",
+  "accountCode": "HSSB-034",
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Accumulated Depreciation_Motor Vehicles",
+  "accountCode": "HSSB-038",
+  "schedule": "Motor Vehicles",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Accumulated Depreciation_Office Equipment",
+  "accountCode": "HSSB-131",
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Computer",
+  "accountCode": "HSSB-031",
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Furniture & Fittings/Tools",
+  "accountCode": "HSSB-033",
+  "schedule": "Furniture & Fittings/ tools",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Motor Vehicles",
+  "accountCode": "HSSB-037",
+  "schedule": "Motor Vehicles",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "PPE - Office Equipment",
+  "accountCode": "HSSB-130",
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Penalties",
+  "accountCode": null,
+  "schedule": "Fines and Penalties",
+  "groupingHead": "Other Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Permanent Placement",
+  "accountCode": null,
+  "schedule": "Permanent Placement",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Petty Cash",
+  "accountCode": "HSSB-166",
+  "schedule": "Petty Cash",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Postage & Courier",
+  "accountCode": "HSSB-105",
+  "schedule": "Postage & Courier",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Prepaid Expenses",
+  "accountCode": "HSSB-129",
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Printing and stationery",
+  "accountCode": "HSSB-107",
+  "schedule": "Printing and stationery",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "RPGT Advance",
+  "accountCode": null,
+  "schedule": "Advance Tax",
+  "groupingHead": "Advance Tax",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "RPGT Expense",
+  "accountCode": null,
+  "schedule": "Tax Expense",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Recruitment Expenses",
+  "accountCode": "HSSB-101",
+  "schedule": "Recruitment Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Rental of Laptop",
+  "accountCode": "Hx-6012",
+  "schedule": "Rental of Computers",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Retained Earnings",
+  "accountCode": "HSSB-058",
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "SST Control",
+  "accountCode": "HSSB-136",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "SST Payable",
+  "accountCode": "HSSB-050",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Share capital",
+  "accountCode": "HSSB-059",
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Staff Medical Expense",
+  "accountCode": "HSSB-152",
+  "schedule": "Staff Medical Expense",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Staff Salaries & Wages",
+  "accountCode": "Hx-6000",
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Staff Welfare & Claims",
+  "accountCode": "Hx-6001",
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Stamp Duty",
+  "accountCode": "HSSB-147",
+  "schedule": "Stamp Duty",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Statutory Liabilities",
+  "accountCode": "HSSB-170",
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Statutory Liabilities - BPJS TK, SSC, SSS, SOCSO, EIS",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Statutory Liabilities - EPF, SSF, CPF, Pag-IBIG/HDMF",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Statutory Liabilities - HRDF, SDL",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Statutory Liabilities - TDS, PCB/MTD, PIT",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Travelling expenses",
+  "accountCode": "HSSB-115",
+  "schedule": "Travelling expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Travelling expenses - COGS",
+  "accountCode": "HSSB-143",
+  "schedule": "Consulting",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Unearned Revenue",
+  "accountCode": "HSSB-140",
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Upkeep of motor vehicles",
+  "accountCode": "HSSB-075",
+  "schedule": "Upkeep of motor vehicles",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "WCL Loan- CIMB Bank (80-1157717-9)",
+  "accountCode": null,
+  "schedule": "WC Term Loan",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HSSB",
+  "accountName": "Work In Progress_Sales",
+  "accountCode": "HSSB-009",
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Accounts Payable",
+  "accountCode": null,
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Accounts Receivable",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Amount Due to HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Bank Charges",
+  "accountCode": null,
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Bank Charges & Transaction Fees",
+  "accountCode": "3.9.3",
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Cash at Bank_MBB MYR",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Cash in Hand",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Deposit",
+  "accountCode": null,
+  "schedule": "Other receivables and deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Dues and Subscriptions",
+  "accountCode": null,
+  "schedule": "Dues and subscriptions",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Employer of Record Services (EOR) - Revenue",
+  "accountCode": "1.6",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Internal Salary Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Legal, audit and professional fees",
+  "accountCode": null,
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Office Rent",
+  "accountCode": "3.2.1",
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Other payables and accruals",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Prepaid Expenses",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Printing & Stationery",
+  "accountCode": "3.4.1",
+  "schedule": "Printing and stationery",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Retained Earnings",
+  "accountCode": null,
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Share Capital",
+  "accountCode": null,
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Staff Salaries and Wages",
+  "accountCode": null,
+  "schedule": "Payroll Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Stamp duty",
+  "accountCode": null,
+  "schedule": "Stamp Duty",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "HexaHR",
+  "accountName": "Statutory Liabilities",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "AR Adjustment",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Account Receivables(2)",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accounts Payable",
+  "accountCode": "ACC-2000",
+  "schedule": "Accounts Payable",
+  "groupingHead": "Accounts Payable",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accounts Receivable",
+  "accountCode": "ACC-1002",
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued Salaries and Wages",
+  "accountCode": null,
+  "schedule": "Accrued Consultant Salary- Incurred but not yet paid",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued Sales | SOFP",
+  "accountCode": null,
+  "schedule": "WIP Sales (incurred but not yet invoiced)",
+  "groupingHead": "Accrued Revenue",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities",
+  "accountCode": "ACC-2004",
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Amanah - Laptop",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Amdocs - Shift Allowance",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Blue Bird",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Citasco - Tax Agent",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Dormitory",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - EOC 2025",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Garuda - Travel & Accomodation",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Hanwha Insurance",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Huawei EOC",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Huawei Leave Compensation",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Internal Employee Claims",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Provisional Audit Fee",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Provisional Audit Fee 2025",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Psikotest",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Satguru - Travel & Accomodation",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Sinergi - Laptop",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Smart Solusindo - Laptop",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Telephone",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Working Permit - Multiplier",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Working Permit - QK",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Working Permit - Subex",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accrued liabilities - Working Permit - xFusion",
+  "accountCode": null,
+  "schedule": "Other Accrued Expenses",
+  "groupingHead": "Accrued Expenses",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accumulated Amortization",
+  "accountCode": null,
+  "schedule": "Software and Technology",
+  "groupingHead": "Intangible Assets",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accumulated Depreciation",
+  "accountCode": null,
+  "schedule": "Motor Vehicles",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accumulated Depreciation on Computer & laptops",
+  "accountCode": null,
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accumulated Depreciation on Office Equipment",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Accumulated Depreciation on Right-of-Use Asset",
+  "accountCode": null,
+  "schedule": "Right of Use Asset",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Actuarial (Gain) Loss - OCI",
+  "accountCode": null,
+  "schedule": "Actuarial Gain/Loss",
+  "groupingHead": "Other Componenents of Equity",
+  "grouping": "Equity",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Advance From Customer",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Advance Recoverable",
+  "accountCode": "ACC-1008",
+  "schedule": "Advance Loan",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Advance to Vendor",
+  "accountCode": "ACC-1009",
+  "schedule": "Advance to Vendor",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amortization Expense - Software",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due From Related Company - HNPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due From Related Party - HBL - USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due From Related Party - HCI",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due From Related Party - HMCL - IDR",
+  "accountCode": null,
+  "schedule": "Hexamatics Myanmar Co. ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due From Related Party - HNPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Nepal Pvt. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due from Related Party_HMCL",
+  "accountCode": null,
+  "schedule": "Hexamatics Myanmar Co. ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due from Related Party_HSPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due from Related Party_HSPL_USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due to Related Company - HSPL",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due to Related Company - HSPL- USD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due to Related Company- HCI",
+  "accountCode": null,
+  "schedule": "Hexamatics Consulting Inc.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due to Related Company- HSPL - SGD",
+  "accountCode": null,
+  "schedule": "Hexamatics Singapore Pte. Ltd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Due to Related Company-HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Payable to related Company- HSSB",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount Payable to related Company- HSSB - MYR",
+  "accountCode": null,
+  "schedule": "Hexamatics Servcomm Sdn. Bhd.",
+  "groupingHead": "Amount Due to Subsidiaries",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Amount due from Related Party_HBL",
+  "accountCode": null,
+  "schedule": "Hexamatics Bangladesh Ltd.",
+  "groupingHead": "Amount Due from Subsidiaries",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Audit fee",
+  "accountCode": null,
+  "schedule": "Audit Fee",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "BSS Revenue - Huawei",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "BSS Revenue - Mercans",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "BSS Revenue - Multiplier",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "BSS Revenue - xFusion",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank Charges",
+  "accountCode": null,
+  "schedule": "Bank Fees and Charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank Mandir - EUR- FOREX",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank Mandir - USD- FOREX",
+  "accountCode": null,
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank_Mandiri_EUR",
+  "accountCode": "ACC-1000C",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank_Mandiri_IDR",
+  "accountCode": "ACC-1000A",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Bank_Mandiri_USD",
+  "accountCode": "ACC-1000B",
+  "schedule": "Cash at Bank",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Business Expenses",
+  "accountCode": "3.4.12",
+  "schedule": "Business Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Car Loan Current",
+  "accountCode": null,
+  "schedule": "Hire Purchase Payables",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Car Loan-Long Term",
+  "accountCode": null,
+  "schedule": "Hire Purchase Payables",
+  "groupingHead": "Loans and Borrowings",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cash in hand",
+  "accountCode": "ACC-1001",
+  "schedule": "Petty Cash",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Centralised Finance Cost",
+  "accountCode": null,
+  "schedule": "Centralised Finance Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Centralised HR Cost",
+  "accountCode": null,
+  "schedule": "Centralised HR Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - Amdocs - Shift Allowance",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - Huawei - Deposit Pulsa",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - Huawei - Others",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - Huawei - Psikotest",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - Linknet - Uniform",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Claims - xFusion",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Company Car - Mitsubishi Pajero",
+  "accountCode": null,
+  "schedule": "Motor Vehicles",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Computers & laptops",
+  "accountCode": null,
+  "schedule": "Computer",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Consultant Claims",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Consultant Expense",
+  "accountCode": null,
+  "schedule": "Business Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Consultant Salaries",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Consultant Salary Advance",
+  "accountCode": null,
+  "schedule": "Other receivables and deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Corporate Tax payable - PPH 25",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration",
+  "accountCode": "Hx-5011",
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration ( Hx-5011 )",
+  "accountCode": null,
+  "schedule": "Immigration Cost",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - Amdocs",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - Huawei",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - Mercans",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - Multiplier",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - Subex",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Cost of Immigration - xFusion",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Deferred Tax Assets",
+  "accountCode": null,
+  "schedule": "Deferred Tax Assets",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Deposits & Advance",
+  "accountCode": null,
+  "schedule": "Deposits",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Depreciation Expense- Computer & Laptop",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Depreciation Expense- Office Equipment",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Depreciation Expense- ROU Asset",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Depreciation Expense- Vehicle",
+  "accountCode": null,
+  "schedule": "Depreciation and Amortization",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "EOC & Severance - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "EOC and Bonus - HSPL",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employee Advance",
+  "accountCode": "ACC-1011",
+  "schedule": "Employee Advance",
+  "groupingHead": "Advance and Deposits",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employee Contribution- BPJS",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employee Contribution- BPJS TK",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employer Contribution- BPJS",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employer Contribution- BPJS TK",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Employer of Record Services (EOR)",
+  "accountCode": "Hx-4000",
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Estimated Liabilites for Employee Benefit",
+  "accountCode": null,
+  "schedule": "Estimated Liabilities for Employee Benefit",
+  "groupingHead": "Trade and Other Payables- Long Term",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Exchange Gain or Loss",
+  "accountCode": null,
+  "schedule": "Exchange (Gain)/Loss",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating Income",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Finance Cost - Vehicle EMI",
+  "accountCode": null,
+  "schedule": "Finance Cost- HP Loan",
+  "groupingHead": "Finance Costs",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Income Tax Article 29",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Income Tax Article 4(2)",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Income Tax Payable - PPH21",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Income Tax Payable - PPH21 2024 2025",
+  "accountCode": null,
+  "schedule": "Statutory Liabilities",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Input Tax",
+  "accountCode": "ACC-1010",
+  "schedule": "VAT Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Claim Payable \u2013 Consultant",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Claim Payable \u2013 Staff",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses - Amdocs",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses - HSPL",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses - Huawei",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses - QualityKiosk",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance Expenses - xFusion",
+  "accountCode": null,
+  "schedule": "Insurance - General",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Insurance- Consultants",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Interest Earned",
+  "accountCode": null,
+  "schedule": "Finance Income",
+  "groupingHead": "Finance Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Interest Expense - Lease Liability",
+  "accountCode": null,
+  "schedule": "Interest on Lease Liability",
+  "groupingHead": "Finance Costs",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "KITAS(DP) Advance",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "KITAS(DP) Advance - Non Current",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Laptop Rent",
+  "accountCode": null,
+  "schedule": "Rental of Computers",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Laptop Rental - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Laptop Rental - Link Net",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Lease liability (current)",
+  "accountCode": null,
+  "schedule": "Lease Liability-Current",
+  "groupingHead": "Lease Liability",
+  "grouping": null,
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Lease liability (long-term)",
+  "accountCode": null,
+  "schedule": "Lease Liability",
+  "groupingHead": "Lease Liability",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Leave Compensation - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "OCI Tax Effect",
+  "accountCode": null,
+  "schedule": "Actuarial Gain/Loss",
+  "groupingHead": "Other Componenents of Equity",
+  "grouping": "Equity",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Office Equipment",
+  "accountCode": null,
+  "schedule": "Office Equipment",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Office Expenses - Petty Cash",
+  "accountCode": null,
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Office expenses",
+  "accountCode": null,
+  "schedule": "Office Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Income",
+  "accountCode": "4.3",
+  "schedule": "Other Income",
+  "groupingHead": "Other Income",
+  "grouping": "Non-Operating income",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - FY 2025- Resigned Employees (PPh 21 annualisation)",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR",
+  "accountCode": "ACC-2001",
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR -  SP2Dk 2023",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR -  Tax Penalty 2.9B (2018 - 2024)",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR - SP2Dk 2023",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR - Tax Contingency Provision- NCL",
+  "accountCode": null,
+  "schedule": "Fine and Penalty Provision",
+  "groupingHead": "Provisions",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Payables - IDR - Tax Penalty 2.9B (2018 - 2024)",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Receivables",
+  "accountCode": "ACC-1003",
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Other Receivables- Long term",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables- Non-Current",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Owner's Equity",
+  "accountCode": "ACC-3001",
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Penalty",
+  "accountCode": null,
+  "schedule": "Fines and Penalties",
+  "groupingHead": "Other Expenses",
+  "grouping": "Non-Operating expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Petty Cash Advance",
+  "accountCode": null,
+  "schedule": "Petty Cash",
+  "groupingHead": "Cash and Bank Balances",
+  "grouping": "Current Asset",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Prepaid Expenses",
+  "accountCode": "ACC-1006",
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Prepaid Insurance",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Prepaid Rental",
+  "accountCode": null,
+  "schedule": "Prepaid Expenses",
+  "groupingHead": "Prepaid Expenses",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Professional fees",
+  "accountCode": null,
+  "schedule": "Legal and professional fees",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Project Expenditure",
+  "accountCode": null,
+  "schedule": "Business Service Support",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Provision for Expected Credit Loss",
+  "accountCode": null,
+  "schedule": "Accounts Receivables",
+  "groupingHead": "Accounts Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Provision of Income Tax (P/L)",
+  "accountCode": null,
+  "schedule": "Income Tax Expense",
+  "groupingHead": "Income Tax Expenses",
+  "grouping": "Non-Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Pulsa Deposit Payable",
+  "accountCode": null,
+  "schedule": "Other payables and accruals",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Non-Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Receivables Written Off",
+  "accountCode": null,
+  "schedule": "AR Written off",
+  "groupingHead": "Accounts Receivable Written Off",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Recruitment Expenses",
+  "accountCode": null,
+  "schedule": "Recruitment Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Rent Expense",
+  "accountCode": null,
+  "schedule": "Rental Expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Repairs and Maintenance",
+  "accountCode": null,
+  "schedule": "Repairs and Maintenance",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Retained Earnings",
+  "accountCode": "ACC-3000",
+  "schedule": "Retained Earnings",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Retained Earnings",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Amdocs",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Ericsson",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - HSPL",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Huawei - Resigned",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Huawei IC",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Link Net",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Multiplier",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Novartis",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - Novartis (Sky Systems)",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - QualityKiosk",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Revenue - xFusion",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Revenue",
+  "grouping": "Revenue",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Right-of-Use Asset",
+  "accountCode": null,
+  "schedule": "Right of Use Asset",
+  "groupingHead": "Property, Plant and Equipments",
+  "grouping": "Non-Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salaries and Employee Wages",
+  "accountCode": null,
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Amdocs",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Ericsson",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - HSPL",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Huawei IC",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Link Net",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Multiplier",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - Novartis",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - QualityKiosk",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Salary CTC - xFusion",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Software and Technology",
+  "accountCode": null,
+  "schedule": "Software and Technology",
+  "groupingHead": "Intangible Assets",
+  "grouping": "Fixed Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Staff Allowance",
+  "accountCode": null,
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Staff Claims",
+  "accountCode": null,
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Staff Welfare",
+  "accountCode": null,
+  "schedule": "Payroll expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Subscription Fees",
+  "accountCode": null,
+  "schedule": "Dues and subscriptions",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Telephone charges",
+  "accountCode": null,
+  "schedule": "Telephone charges",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Training & Development",
+  "accountCode": null,
+  "schedule": "Training Expense",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Travel &  Accommodation Expenses",
+  "accountCode": null,
+  "schedule": "Travelling expenses",
+  "groupingHead": "Administrative Expenses",
+  "grouping": "Operating Expenses",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Travel Expenses- Consultants - Amdocs",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Travel Expenses- Consultants - Huawei",
+  "accountCode": null,
+  "schedule": "EOR Sales",
+  "groupingHead": "Cost of Goods Sold",
+  "grouping": "Cost of Goods Sold",
+  "isPL": true
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Unearned Revenue",
+  "accountCode": null,
+  "schedule": "Unearned Revenue",
+  "groupingHead": "Contract Liabilities",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Unpaid Capital Stock",
+  "accountCode": null,
+  "schedule": "Share Capital",
+  "groupingHead": "Share Capital and Retained Earnings",
+  "grouping": "Share Capital",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Unrealised Gain/loss",
+  "accountCode": null,
+  "schedule": "Other Receivables",
+  "groupingHead": "Other Receivables",
+  "grouping": "Current Assets",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "VAT Payable",
+  "accountCode": "ACC-2004",
+  "schedule": "SST/VAT Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Withholding Tax Payable",
+  "accountCode": null,
+  "schedule": "Withholding tax Payable",
+  "groupingHead": "Trade and Other Payables",
+  "grouping": "Current Liabilities",
+  "isPL": false
+ },
+ {
+  "entity": "PTHIT",
+  "accountName": "Withholding tax receivables",
+  "accountCode": "ACC-1007",
+  "schedule": "Advance Tax",
+  "groupingHead": "Advance Tax",
+  "grouping": "Current Assets",
+  "isPL": false
+ }
+]

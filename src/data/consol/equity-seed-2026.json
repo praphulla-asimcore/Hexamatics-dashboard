@@ -1,0 +1,50 @@
+{
+ "HSSB": {
+  "shareCapitalMyr": 1000000,
+  "openingRetainedEarningsMyr": 3104527.49
+ },
+ "HCSSB": {
+  "shareCapitalMyr": 1000,
+  "openingRetainedEarningsMyr": 133396.4
+ },
+ "HexaHR": {
+  "shareCapitalMyr": 50000,
+  "openingRetainedEarningsMyr": -51085
+ },
+ "HSPL": {
+  "shareCapitalMyr": 328290,
+  "openingRetainedEarningsMyr": 8545761.4522406
+ },
+ "HCI": {
+  "shareCapitalMyr": 788080,
+  "openingRetainedEarningsMyr": -31449.0621522509
+ },
+ "HMCL": {
+  "shareCapitalMyr": 78632.2575,
+  "openingRetainedEarningsMyr": 334339.80807803
+ },
+ "PTHIT": {
+  "shareCapitalMyr": 6768,
+  "openingRetainedEarningsMyr": 1994373.92602641
+ },
+ "HBL": {
+  "shareCapitalMyr": 0,
+  "openingRetainedEarningsMyr": 0
+ },
+ "HNPL": {
+  "shareCapitalMyr": 190338.999878555,
+  "openingRetainedEarningsMyr": -28880.156656179
+ },
+ "HACL": {
+  "shareCapitalMyr": 90262.92,
+  "openingRetainedEarningsMyr": -170216.443932755
+ },
+ "HLL": {
+  "shareCapitalMyr": 0,
+  "openingRetainedEarningsMyr": -5656.28340210729
+ },
+ "HTPL": {
+  "shareCapitalMyr": 40380,
+  "openingRetainedEarningsMyr": -104328.517260218
+ }
+}

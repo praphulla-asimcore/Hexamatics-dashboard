@@ -1,0 +1,367 @@
+[
+ {
+  "id": "wb-paje-2026",
+  "kind": "PAJE",
+  "period": "2026-01",
+  "description": "Opening consolidation adjustments brought forward (PAJE 1.1.2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "PPE",
+    "amount": 843.93
+   },
+   {
+    "line": "INV_SUB",
+    "amount": -5579303.92
+   },
+   {
+    "line": "DTA",
+    "amount": -604728.44
+   },
+   {
+    "line": "AR",
+    "amount": 69489.72
+   },
+   {
+    "line": "DUE_FROM_SUB",
+    "amount": 203198
+   },
+   {
+    "line": "SHARE_CAP",
+    "amount": 1439764.84
+   },
+   {
+    "line": "FX_RESERVE",
+    "amount": -246077.53
+   },
+   {
+    "line": "RETAINED",
+    "amount": 4816197.05
+   },
+   {
+    "line": "NCI",
+    "amount": -26069.71
+   },
+   {
+    "line": "TOP",
+    "amount": -73313.94
+   }
+  ]
+ },
+ {
+  "id": "wb-caje-2026-10",
+  "kind": "CAJE",
+  "period": "2026-10",
+  "description": "Current-year consolidation adjustments Jan\u2013Oct 2026 (CAJE, YTD) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "INV_SUB",
+    "amount": -213839
+   },
+   {
+    "line": "DUE_FROM_SUB",
+    "amount": -203198
+   },
+   {
+    "line": "SHARE_CAP",
+    "amount": 133987.34
+   },
+   {
+    "line": "FX_RESERVE",
+    "amount": -79880.48
+   },
+   {
+    "line": "RETAINED",
+    "amount": 841613.68
+   },
+   {
+    "line": "NCI",
+    "amount": 3295.06
+   },
+   {
+    "line": "TOP",
+    "amount": 82418.1
+   },
+   {
+    "line": "OTHER_INC",
+    "amount": -584619.7
+   },
+   {
+    "line": "OTHER_EXP",
+    "amount": 20223
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-01",
+  "kind": "ELIM",
+  "period": "2026-01",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 348280.26
+   },
+   {
+    "line": "COGS",
+    "amount": -281136.23
+   },
+   {
+    "line": "ADMIN",
+    "amount": -64827.02
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -2317.01
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-02",
+  "kind": "ELIM",
+  "period": "2026-02",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 311318.25
+   },
+   {
+    "line": "COGS",
+    "amount": -251246.28
+   },
+   {
+    "line": "ADMIN",
+    "amount": -58899.14
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -1172.83
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-03",
+  "kind": "ELIM",
+  "period": "2026-03",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 368733.59
+   },
+   {
+    "line": "COGS",
+    "amount": -285065.02
+   },
+   {
+    "line": "ADMIN",
+    "amount": -85898.9
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": 2230.33
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-04",
+  "kind": "ELIM",
+  "period": "2026-04",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 348823.16
+   },
+   {
+    "line": "COGS",
+    "amount": -267538.93
+   },
+   {
+    "line": "ADMIN",
+    "amount": -80821.21
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -463.02
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-05",
+  "kind": "ELIM",
+  "period": "2026-05",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 314642.12
+   },
+   {
+    "line": "COGS",
+    "amount": -249784.96
+   },
+   {
+    "line": "ADMIN",
+    "amount": -65011.11
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": 153.95
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-06",
+  "kind": "ELIM",
+  "period": "2026-06",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 356566.16
+   },
+   {
+    "line": "COGS",
+    "amount": -261946.14
+   },
+   {
+    "line": "ADMIN",
+    "amount": -96405.5
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": 1785.48
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-07",
+  "kind": "ELIM",
+  "period": "2026-07",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 321216.85
+   },
+   {
+    "line": "COGS",
+    "amount": -242823.86
+   },
+   {
+    "line": "ADMIN",
+    "amount": -77977.33
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -415.66
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-08",
+  "kind": "ELIM",
+  "period": "2026-08",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 328321.55
+   },
+   {
+    "line": "COGS",
+    "amount": -249388.96
+   },
+   {
+    "line": "ADMIN",
+    "amount": -77972.38
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -960.21
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-09",
+  "kind": "ELIM",
+  "period": "2026-09",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 335256.6
+   },
+   {
+    "line": "COGS",
+    "amount": -244284.05
+   },
+   {
+    "line": "ADMIN",
+    "amount": -90887.38
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": -85.17
+   }
+  ]
+ },
+ {
+  "id": "wb-icpl-2026-10",
+  "kind": "ELIM",
+  "period": "2026-10",
+  "description": "Intragroup revenue / expense elimination (IC_Elimination_2026) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "REVENUE",
+    "amount": 425944.9
+   },
+   {
+    "line": "COGS",
+    "amount": -296737.15
+   },
+   {
+    "line": "ADMIN",
+    "amount": -129496.84
+   },
+   {
+    "line": "FX_GAIN",
+    "amount": 289.09
+   }
+  ]
+ },
+ {
+  "id": "wb-hbl-waiver",
+  "kind": "ELIM",
+  "period": "2026-01",
+  "description": "Gain on IC write-off (HBL) against IC receivables written off \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "OTHER_INC",
+    "amount": 601817.69
+   },
+   {
+    "line": "IMPAIRMENT",
+    "amount": -601817.69
+   }
+  ]
+ },
+ {
+  "id": "wb-wcl-hssb-2026-10",
+  "kind": "RECLASS",
+  "period": "2026-10",
+  "entity": "HSSB",
+  "description": "Current portion of borrowings (WCL Split) \u2014 imported from workbook",
+  "lines": [
+   {
+    "line": "LOAN_NC",
+    "amount": 321244.66
+   },
+   {
+    "line": "LOAN_C",
+    "amount": -321244.66
+   }
+  ]
+ }
+]

@@ -6,7 +6,7 @@ export const dynamic = 'force-dynamic'
 export default async function FinancialsPage() {
   // Auth is handled by middleware
   return (
-    <div className="min-h-screen bg-gray-950">
+    <div className="min-h-screen">
       <NavBar />
       <FinancialsClient />
     </div>

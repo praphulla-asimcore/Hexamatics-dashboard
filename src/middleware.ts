@@ -41,5 +41,6 @@ export const config = {
     '/board/:path*',
     '/financials/:path*',
     '/executive/:path*',
+    '/consolidation/:path*',
   ],
 }

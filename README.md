@@ -90,6 +90,35 @@ To verify: **Vercel Dashboard → Your Project → Cron Jobs** tab.
 
 ---
 
+## Group Consolidation (`/consolidation`)
+
+Automates the monthly close in *Hexamatics Group Monthly Consolidation Procedure*: trial balances come from Zoho Books, are mapped to statement lines, translated under IAS 21, eliminated, adjusted and checked against the `00 Controls` panel. The October 2026 workbook is loaded as seed data, so the module starts from the same position as the spreadsheet.
+
+**Monthly flow**
+1. **Data Load**: *Pull all Zoho entities* fetches each org's trial balance at month end (balances from inception, so the month's movement is the change from last month), plus intercompany AR/AP ageing and, optionally, intragroup invoices. Dormant or disposed entities (HBL, HACL, HLL, HTPL) are loaded by CSV. Pull again until each entity confirms its books are closed.
+2. **Mapping**: new Zoho accounts appear here with a suggested line; they must be mapped before control C12 passes.
+3. **FX & Translation**: *Fetch from BNM* loads closing and monthly average middle rates; any rate can be overridden. The translation reserve is proved per entity.
+4. **Intercompany**: pair reconciliation (matched, approved difference, FX difference, exception) and the automatic eliminations.
+5. **Adjustments**: PAJE, CAJE, ELIM and RECLASS journals (must balance).
+6. **Statements**: consolidated BS and P&L with entity, PAJE, CAJE, elimination and consolidated columns.
+7. **Checklist** and **Command Center**: the 35-item SOP checklist, controls C1–C16 with a master flag, and preparer → reviewer → approver sign-off. Approval locks the period and saves a snapshot.
+8. **Export pack**: an Excel file with controls, BS, P&L, translation reserve, IC reconciliation, adjustments, checklist and issues.
+
+Viewers can read everything. Changes need the `admin` role.
+
+**Environment variables**
+
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | Postgres. Tables `consol_*` are created and seeded on first use. |
+| `BNM_SESSION` | Optional. BNM rate session, default `1200`. |
+| `BNM_RATE_TYPE` | Optional. `middle_rate` (default), `buying_rate` or `selling_rate`. |
+| `CONSOL_ALLOW_SAME_SIGNER` | Optional. `1` lets one person prepare, review and approve (testing only). |
+
+**Checking the Zoho reports**: `GET /api/consol/probe?entity=HSSB&period=2026-11&kind=tb` (also `tb-month`, `aging-ar`, `aging-ap`) returns the raw Zoho response next to what the parser read from it. Run it once per org before the first live close.
+
+**Regression test**: `npx -y tsx scripts/consol-golden.ts` recomputes October 2026 from the seed data and compares every line with the workbook.
+
 ## Local Development
 
 ```bash
