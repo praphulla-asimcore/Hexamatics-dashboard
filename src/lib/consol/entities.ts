@@ -53,6 +53,16 @@ export function resolveCounterparty(text: string | null | undefined): string | n
   return null
 }
 
+/**
+ * Group company named by a Zoho customer / vendor. Stricter than
+ * resolveCounterparty: the contact must also mention Hexa, so outside
+ * customers such as "ABC Singapore Pte Ltd" are not taken for HSPL.
+ */
+export function resolveGroupContact(name: string | null | undefined): string | null {
+  if (!name || !/hexa/i.test(name)) return null
+  return resolveCounterparty(name)
+}
+
 export function entityInScope(e: ConsolEntity, period: string): boolean {
   if (e.consolidatedFrom && period < e.consolidatedFrom) return false
   if (e.consolidatedTo && period > e.consolidatedTo) return false
