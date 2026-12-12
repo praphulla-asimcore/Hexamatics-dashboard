@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { requireActor, isResponse, fail, bad } from '@/lib/consol/api'
 import { CONSOL_ENTITY_MAP } from '@/lib/consol/entities'
 import { validPeriod } from '@/lib/consol/service'
-import { fetchRawTrialBalance, parseTrialBalance } from '@/lib/consol/zoho-tb'
+import { fetchRawTrialBalance, parseTrialBalance, earliestFrom } from '@/lib/consol/zoho-tb'
 import { fetchRawAging, parseAging } from '@/lib/consol/zoho-ic'
 import { periodEnd, periodStart } from '@/lib/consol/period'
 
@@ -25,7 +25,7 @@ export async function GET(req: Request) {
   try {
     let raw: any, parsed: any
     if (kind === 'tb' || kind === 'tb-month') {
-      raw = await fetchRawTrialBalance(entity.zohoOrgId, kind === 'tb' ? '2000-01-01' : periodStart(period), periodEnd(period))
+      raw = await fetchRawTrialBalance(entity.zohoOrgId, kind === 'tb' ? earliestFrom(period) : periodStart(period), periodEnd(period))
       const rows = parseTrialBalance(raw)
       const debit = rows.reduce((s, r) => s + r.debit, 0), credit = rows.reduce((s, r) => s + r.credit, 0)
       parsed = { count: rows.length, debit, credit, difference: debit - credit, rows }

@@ -8,7 +8,9 @@
  *
  * To avoid relying on how Zoho presents opening balances, each month is read
  * as two inception-to-date trial balances:
- *     closing(m)  = debit − credit from 2000-01-01 to the end of month m
+ *     closing(m)  = debit − credit from the earliest date Zoho allows to the end of month m
+ * Zoho rejects a trial-balance range longer than 10 years, so the range starts
+ * 10 years before the end of the month being pulled (see earliestFrom).
  *     net(m)      = closing(m) − closing(m − 1)
  * Balance-sheet lines use closing(m); profit-or-loss lines use net(m).
  *
@@ -92,10 +94,20 @@ export async function fetchRawTrialBalance(orgId: string, from: string, to: stri
   })
 }
 
-const INCEPTION = '2000-01-01'
+/**
+ * First day of the widest range Zoho accepts for a trial balance ending in
+ * `period` (10 years less one day, e.g. 2016-12-01 for November 2026).
+ * Pass `anchor` to keep the same start date when pulling an earlier month,
+ * so the two balances being compared cover the same history.
+ */
+export function earliestFrom(anchor: Period): string {
+  const [y, m] = anchor.split('-').map(Number)
+  const d = new Date(Date.UTC(y - 10, m, 1)) // first day of the month after `anchor`, 10 years back
+  return d.toISOString().slice(0, 10)
+}
 
-export async function fetchInceptionBalances(orgId: string, period: Period): Promise<{ rows: ParsedTbRow[]; raw: any }> {
-  const raw = await fetchRawTrialBalance(orgId, INCEPTION, periodEnd(period))
+export async function fetchInceptionBalances(orgId: string, period: Period, anchor: Period = period): Promise<{ rows: ParsedTbRow[]; raw: any }> {
+  const raw = await fetchRawTrialBalance(orgId, earliestFrom(anchor), periodEnd(period))
   return { rows: parseTrialBalance(raw), raw }
 }
 
@@ -114,7 +126,7 @@ export async function pullEntityMonth(
   let prev = prevClosing
   const { month } = parsePeriod(period)!
   if (!prev) {
-    const p = await fetchInceptionBalances(orgId, previousPeriod(period))
+    const p = await fetchInceptionBalances(orgId, previousPeriod(period), period)
     prev = new Map(p.rows.map((r) => [accountKey(r.accountCode, r.accountName), r.net]))
     if (month !== 1) warnings.push(`${previousPeriod(period)} was not loaded; its closing balances were read from Zoho for the month's movement`)
   }
