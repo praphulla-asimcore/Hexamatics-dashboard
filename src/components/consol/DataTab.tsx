@@ -80,8 +80,10 @@ export function DataTab({ period, overview: d, reload, notify, isAdmin, locked }
                       {r?.error && <span className="text-rose-300">{r.error}</span>}
                       {r?.tb && <div className="text-emerald-300">TB {r.tb.rows} accounts{r.tb.accountsChangedSinceLastLoad != null ? ` · ${r.tb.accountsChangedSinceLastLoad} changed since last pull` : ''}</div>}
                       {r?.tb?.warnings?.map((w: string, i: number) => <div key={i} className="text-amber-300">{w}</div>)}
-                      {r?.icTrade && <div className={r.icTrade.unrecognised ? 'text-amber-300' : 'text-gray-300'}>{r.icTrade.unrecognised ? 'Ageing report not recognised — check with Probe' : `IC AR/AP ${r.icTrade.rows} balances`}</div>}
-                      {r?.icPl && <div className="text-gray-300">{r.icPl.skipped ? r.icPl.reason : `IC sales ${r.icPl.rows} lines`}</div>}
+                      {r?.icTrade?.error && <div className="text-rose-300">IC AR/AP: {r.icTrade.error}</div>}
+                      {r?.icTrade && !r.icTrade.error && <div className={r.icTrade.unrecognised ? 'text-amber-300' : 'text-gray-300'}>{r.icTrade.unrecognised ? `Ageing report not recognised — layout: ${r.icTrade.layout ?? ''}` : `IC AR/AP ${r.icTrade.rows} balances${r.icTrade.layout ? ` (not read: ${r.icTrade.layout})` : ''}`}</div>}
+                      {r?.icPl?.error && <div className="text-rose-300">IC sales: {r.icPl.error}</div>}
+                      {r?.icPl && !r.icPl.error && <div className="text-gray-300">{r.icPl.skipped ? r.icPl.reason : `IC sales ${r.icPl.rows} lines`}</div>}
                     </td>
                     <td className="space-x-1.5">
                       <button className="hx-btn-ghost !py-1" disabled={disabled || !!running} onClick={async () => { await pull(e.code); reload() }}>Pull</button>

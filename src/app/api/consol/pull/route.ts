@@ -33,10 +33,13 @@ export async function POST(req: Request) {
       await db.replaceEntityPeriodTb(entity.code, period, lines, 'zoho', actor.email, { zohoProfitYtd })
       out.tb = { rows: lines.length, closingSum: lines.reduce((s, l) => s + l.closing, 0), zohoProfitYtd, warnings, accountsChangedSinceLastLoad: existing ? changed : null }
     }
+    // A failure in the IC pulls must not hide a trial balance that loaded fine.
     if (what.includes('icTrade')) {
-      const { rows, unrecognised } = await pullIcTrade(entity.code, entity.zohoOrgId, period)
-      if (!unrecognised) await db.replaceIcTrade(period, entity.code, rows, 'zoho-aging')
-      out.icTrade = { rows: rows.length, unrecognised }
+      try {
+        const { rows, unrecognised, layout } = await pullIcTrade(entity.code, entity.zohoOrgId, period)
+        if (!unrecognised) await db.replaceIcTrade(period, entity.code, rows, 'zoho-aging')
+        out.icTrade = { rows: rows.length, unrecognised, layout }
+      } catch (e: any) { out.icTrade = { error: e.message } }
     }
     if (what.includes('icPl')) {
       const journals = await db.getJournals(period.slice(0, 4))
@@ -44,10 +47,13 @@ export async function POST(req: Request) {
       if (imported && !body.replaceImported) {
         out.icPl = { skipped: true, reason: `${period} already has the intragroup P&L elimination imported from the workbook. Pull again with "replace imported" to use Zoho invoices instead.` }
       } else {
-        if (imported) await db.deleteJournal(`wb-icpl-${period}`)
-        const rows = await pullIcSales(entity.code, entity.zohoOrgId, period)
-        await db.replaceIcPl(period, entity.code, rows, 'zoho-invoices')
-        out.icPl = { rows: rows.length, total: rows.reduce((s, r) => s + r.amountSellerLocal, 0) }
+        try {
+          const rows = await pullIcSales(entity.code, entity.zohoOrgId, period)
+          // Only drop the workbook journal once the Zoho invoices are in hand.
+          if (imported) await db.deleteJournal(`wb-icpl-${period}`)
+          await db.replaceIcPl(period, entity.code, rows, 'zoho-invoices')
+          out.icPl = { rows: rows.length, total: rows.reduce((s, r) => s + r.amountSellerLocal, 0) }
+        } catch (e: any) { out.icPl = { error: e.message } }
       }
     }
     await db.audit(actor.email, 'pull', period, out)

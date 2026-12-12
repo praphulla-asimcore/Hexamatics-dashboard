@@ -9,6 +9,7 @@
  */
 import { zohoFetch } from '../zoho-auth'
 import { resolveCounterparty } from './entities'
+import { describeShape } from './zoho-tb'
 import type { IcTradeBalance, IcPlLine, Period } from './types'
 import { periodEnd, periodStart } from './period'
 
@@ -21,7 +22,8 @@ export async function fetchRawAging(orgId: string, kind: 'ar' | 'ap', asOf: stri
   return zohoFetch(kind === 'ar' ? '/reports/aragingsummary' : '/reports/apagingsummary', {
     organization_id: orgId,
     as_of_date: asOf,
-    aging_by: 'invoiceduedate',
+    // aging_by is left to Zoho's default: AP rejects 'invoiceduedate', and the
+    // basis does not change the total owed per contact, which is all we use.
     interval_range: '30',
     number_of_columns: '4',
     interval_type: 'days',
@@ -43,20 +45,22 @@ export function parseAging(raw: any): { contact: string; total: number }[] {
   return out
 }
 
-export async function pullIcTrade(entity: string, orgId: string, period: Period): Promise<{ rows: IcTradeBalance[]; unrecognised: boolean }> {
+export async function pullIcTrade(entity: string, orgId: string, period: Period): Promise<{ rows: IcTradeBalance[]; unrecognised: boolean; layout?: string }> {
   const rows: IcTradeBalance[] = []
   let parsedAny = false
+  const layouts: string[] = []
   for (const kind of ['ar', 'ap'] as const) {
     const raw = await fetchRawAging(orgId, kind, periodEnd(period))
     const contacts = parseAging(raw)
     if (contacts.length) parsedAny = true
+    else layouts.push(`${kind.toUpperCase()}: ${describeShape(raw)}`)
     for (const c of contacts) {
       const cp = resolveCounterparty(c.contact)
       if (!cp || cp === entity || Math.abs(c.total) < 0.005) continue
       rows.push({ period, entity, counterparty: cp, side: kind === 'ar' ? 'receivable' : 'payable', amountLocal: Math.abs(c.total), source: 'zoho-aging' })
     }
   }
-  return { rows, unrecognised: !parsedAny }
+  return { rows, unrecognised: !parsedAny, layout: layouts.length ? layouts.join(' || ') : undefined }
 }
 
 /** Invoices raised by `entity` to other group entities in the month, in functional currency. */
