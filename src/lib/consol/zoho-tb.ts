@@ -84,6 +84,25 @@ export function parseTrialBalance(raw: any): ParsedTbRow[] {
   return out
 }
 
+/**
+ * A short description of a Zoho response's layout (keys only, no amounts or
+ * names), included in errors so an unexpected format can be diagnosed.
+ */
+export function describeShape(raw: any): string {
+  const parts: string[] = []
+  if (raw && typeof raw === 'object') parts.push(`top: ${Object.keys(raw).slice(0, 12).join(',')}`)
+  const seen = new Set<string>()
+  const walk = (node: any, path: string, depth: number) => {
+    if (!node || typeof node !== 'object' || depth > 6 || parts.length > 8) return
+    if (Array.isArray(node)) { if (node.length) walk(node[0], `${path}[0]`, depth + 1); return }
+    const sig = Object.keys(node).sort().join(',')
+    if (!seen.has(sig)) { seen.add(sig); parts.push(`${path || '.'}: {${Object.keys(node).slice(0, 15).join(',')}}`) }
+    for (const [k, v] of Object.entries(node)) if (v && typeof v === 'object') walk(v, `${path}.${k}`, depth + 1)
+  }
+  walk(raw, '', 0)
+  return parts.join(' | ').slice(0, 900)
+}
+
 export async function fetchRawTrialBalance(orgId: string, from: string, to: string): Promise<any> {
   return zohoFetch('/reports/trialbalance', {
     organization_id: orgId,
@@ -121,7 +140,7 @@ export async function pullEntityMonth(
 ): Promise<{ lines: (TbLine & { zohoAccountId?: string | null; zohoAccountType?: string | null })[]; zohoProfitYtd: number | null; warnings: string[] }> {
   const warnings: string[] = []
   const cur = await fetchInceptionBalances(orgId, period)
-  if (!cur.rows.length) throw new Error(`Zoho returned no trial-balance rows for ${entity} ${period} — open the probe to inspect the response`)
+  if (!cur.rows.length) throw new Error(`Zoho returned no trial-balance rows the parser recognises for ${entity} ${period}. Response layout — ${describeShape(cur.raw)}`)
 
   let prev = prevClosing
   const { month } = parsePeriod(period)!
